@@ -620,7 +620,7 @@ def main_from_config():
         "normalize_submission": True,
 
         # misc
-        "submission": "submission_supervised_clip.csv",
+        "submission": "submission.csv",
         "seed": 42,
         "verbose": True,
     }
