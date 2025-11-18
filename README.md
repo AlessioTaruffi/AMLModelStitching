@@ -2,5 +2,5 @@
 
 This repository contains our final CLIP-style adapter for mapping text embeddings into the image-embedding space and generating a `submission.csv` for Kaggle.
 
-## Beware
-Since the dataset was too big we were not able to add it to the repo. Be sure to download the .npz separately and update the paths in the config variable
+## Dataset
+The main function does include the code necessary to download the dataset directly from Kaggle and unzip it. Be sure to have the Kaggle API set up for the command to correctly run. No paths update should be necessary.
